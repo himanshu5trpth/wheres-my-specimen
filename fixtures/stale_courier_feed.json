@@ -1,0 +1,16 @@
+{
+  "tenant_id": "hosp-lab-01",
+  "subject_id": "ACC-2026-772",
+  "policy_version": "specimen-trace-v1",
+  "feed_current": false,
+  "scope_complete": false,
+  "nodes": [
+    {
+      "id": "SPEC-X",
+      "parent": null,
+      "milestone": "collected",
+      "issuer": "ClinicDraw",
+      "label_ok": false
+    }
+  ]
+}

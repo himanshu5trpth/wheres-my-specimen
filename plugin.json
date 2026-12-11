@@ -1,0 +1,18 @@
+{
+  "name": "wheres-my-specimen",
+  "displayName": "Where's My Specimen?",
+  "version": "0.1.0",
+  "description": "Where's My Specimen?: Follow the specimen, not the paper trail.",
+  "author": {
+    "name": "Himanshu Tripathi"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/himanshu5trpth/wheres-my-specimen",
+  "repository": "https://github.com/himanshu5trpth/wheres-my-specimen",
+  "skills": [
+    "skills/specimen"
+  ],
+  "commands": [
+    "/specimen"
+  ]
+}

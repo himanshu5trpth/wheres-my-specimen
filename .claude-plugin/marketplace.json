@@ -1,0 +1,14 @@
+{
+  "name": "wheres-my-specimen-marketplace",
+  "owner": {
+    "name": "Himanshu Tripathi"
+  },
+  "plugins": [
+    {
+      "name": "wheres-my-specimen",
+      "source": "./",
+      "description": "Where's My Specimen?: Follow the specimen, not the paper trail.",
+      "version": "0.1.0"
+    }
+  ]
+}

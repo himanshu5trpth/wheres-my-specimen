@@ -1,0 +1,30 @@
+{
+  "tenant_id": "hosp-lab-01",
+  "subject_id": "ACC-2026-771",
+  "policy_version": "specimen-trace-v1",
+  "feed_current": true,
+  "scope_complete": true,
+  "nodes": [
+    {
+      "id": "SPEC-PARENT",
+      "parent": null,
+      "milestone": "received_central_lab",
+      "issuer": "MainLab",
+      "label_ok": true
+    },
+    {
+      "id": "ALIQ-1",
+      "parent": "SPEC-PARENT",
+      "milestone": "result_reported",
+      "issuer": "MainLab",
+      "label_ok": true
+    },
+    {
+      "id": "ALIQ-2",
+      "parent": "SPEC-PARENT",
+      "milestone": "transport_to_ref_lab",
+      "issuer": "RefLab",
+      "label_ok": true
+    }
+  ]
+}
